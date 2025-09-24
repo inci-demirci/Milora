@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/anaSayfaFragment">
+
+    <fragment
+        android:id="@+id/anaSayfaFragment"
+        android:name="com.example.milora.fragment.anaSayfaFragment"
+        android:label="fragment_ana_sayfa"
+        tools:layout="@layout/fragment_ana_sayfa" >
+        <action
+            android:id="@+id/action_anaSayfaFragment_to_sepetFragment"
+            app:destination="@id/sepetFragment" />
+        <action
+            android:id="@+id/action_anaSayfaFragment_to_favorilerFragment"
+            app:destination="@id/favorilerFragment" />
+        <action
+            android:id="@+id/action_anaSayfaFragment_to_elbiseFragment"
+            app:destination="@id/elbiseFragment" />
+        <action
+            android:id="@+id/action_anaSayfaFragment_to_etekSortFragment"
+            app:destination="@id/etekSortFragment" />
+        <action
+            android:id="@+id/action_anaSayfaFragment_to_bluzFragment"
+            app:destination="@id/bluzFragment" />
+        <action
+            android:id="@+id/action_anaSayfaFragment_to_pantolonFragment"
+            app:destination="@id/pantolonFragment" />
+        <action
+            android:id="@+id/action_anaSayfaFragment_to_tisortFragment"
+            app:destination="@id/tisortFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/sepetFragment"
+        android:name="com.example.milora.fragment.sepetFragment"
+        android:label="fragment_sepet"
+        tools:layout="@layout/fragment_sepet" />
+    <fragment
+        android:id="@+id/favorilerFragment"
+        android:name="com.example.milora.fragment.favorilerFragment"
+        android:label="fragment_favoriler"
+        tools:layout="@layout/fragment_favoriler" />
+    <fragment
+        android:id="@+id/elbiseFragment"
+        android:name="com.example.milora.fragment.elbiseFragment"
+        android:label="fragment_elbise"
+        tools:layout="@layout/fragment_elbise" />
+    <fragment
+        android:id="@+id/etekSortFragment"
+        android:name="com.example.milora.fragment.etekSortFragment"
+        android:label="fragment_etek_sort"
+        tools:layout="@layout/fragment_etek_sort" />
+    <fragment
+        android:id="@+id/bluzFragment"
+        android:name="com.example.milora.fragment.bluzFragment"
+        android:label="fragment_bluz"
+        tools:layout="@layout/fragment_bluz" />
+    <fragment
+        android:id="@+id/pantolonFragment"
+        android:name="com.example.milora.fragment.pantolonFragment"
+        android:label="fragment_pantolon"
+        tools:layout="@layout/fragment_pantolon" />
+    <fragment
+        android:id="@+id/tisortFragment"
+        android:name="com.example.milora.fragment.tisortFragment"
+        android:label="fragment_tisort"
+        tools:layout="@layout/fragment_tisort" />
+</navigation>
